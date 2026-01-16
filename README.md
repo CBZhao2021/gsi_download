@@ -62,7 +62,7 @@ Usage
 Edit the Example usage section in the script:
 ```python
 if __name__ == "__main__":
-    AOI_PATH = r"C:\path\to\aoi.shp"
+    AOI_PATH = r"./path/to/aoi.shp"
     OUT_DIR = r"./output"
 
     URL_TEMPLATE = "https://maps.gsi.go.jp/xyz/nendophoto2022/{z}/{x}/{y}.png"

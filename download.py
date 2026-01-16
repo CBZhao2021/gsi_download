@@ -562,7 +562,7 @@ def download_tiles_and_mosaic_to_4326(
 # =========================
 
 if __name__ == "__main__":
-    AOI_PATH = r"C:\zcb\data\project\minoh\info\minoh\minoh.shp"
+    AOI_PATH = r"./path/to/minoh.shp"
     OUT_DIR = r"./output"
 
     # Example observed:
